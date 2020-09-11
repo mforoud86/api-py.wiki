@@ -1,1 +1,1 @@
-Check out the "Getting Started" guide here
+[Check out the Getting Started guide here](https://github.com/mforoud86/api-py/wiki/Getting-Started)
