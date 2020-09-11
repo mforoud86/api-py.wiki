@@ -1,0 +1,1 @@
+Check out the "Getting Started" guide here
